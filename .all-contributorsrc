@@ -17,6 +17,13 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/102964655?v=4",
       "profile": "https://github.com/Mayur-Mahajan-Realtimate",
       "contributions": ["code"]
+    },
+    {
+      "login": "unknoxx",
+      "name": "Tobi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/81586558?v=4",
+      "profile": "https://github.com/unknoxx",
+      "contributions": ["code", "doc"]
     }
   ],
   "commitConvention": "angular"
